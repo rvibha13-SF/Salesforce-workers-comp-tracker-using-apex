@@ -153,3 +153,4 @@ public with sharing class ClaimTriggerHandler extends TriggerHandler {
 
 
 // Testing Branching & Merging via Github Desktop
+}
