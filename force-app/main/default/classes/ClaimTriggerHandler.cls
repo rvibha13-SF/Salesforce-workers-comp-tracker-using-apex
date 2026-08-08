@@ -1,3 +1,5 @@
+
+
 /**
  * Claim Trigger Handler
  * Extends the virtual TriggerHandler framework class and overrides the context methods
@@ -147,4 +149,8 @@ public with sharing class ClaimTriggerHandler extends TriggerHandler {
         }
         return employeeIds;
     }
+}
+
+
+// Testing Branching & Merging via Github Desktop
 }
